@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "description": "CreditRadar 样例黄金集：5 份企业征信 PDF，字段级期望值。数据为合成数据。",
+  "samples": [
+    {
+      "file": "samples/pdf/苏州恒锐精密制造有限公司-企业信用报告.pdf",
+      "company": { "name": "苏州恒锐精密制造有限公司", "uscc": "91320583MA1XK7Q23R" },
+      "loans": [
+        { "lender": "中国工商银行昆山分行", "amount": 5000000, "balance": 4200000, "maturity_date": "2026-12-01", "status": "active" },
+        { "lender": "中国建设银行昆山分行", "amount": 3000000, "balance": 2600000, "maturity_date": "2026-12-24", "status": "active" },
+        { "lender": "宁波银行苏州分行", "amount": 2000000, "balance": 1800000, "maturity_date": "2027-01-23", "status": "active" },
+        { "lender": "江苏银行昆山支行", "amount": 1500000, "balance": 1200000, "maturity_date": "2027-02-22", "status": "active" },
+        { "lender": "中国农业银行昆山分行", "amount": 4000000, "balance": 4000000, "maturity_date": "2027-05-10", "status": "active" }
+      ]
+    },
+    {
+      "file": "samples/pdf/杭州云栖数字科技有限公司-企业信用报告.pdf",
+      "company": { "name": "杭州云栖数字科技有限公司", "uscc": "91330106MA2H8YQ64K" },
+      "loans": [
+        { "lender": "杭州银行科技支行", "amount": 3000000, "balance": 3000000, "maturity_date": "2027-06-15", "status": "active" },
+        { "lender": "招商银行杭州分行", "amount": 2000000, "balance": 1500000, "maturity_date": "2027-03-10", "status": "active" }
+      ]
+    },
+    {
+      "file": "samples/pdf/宁波甬盛国际贸易有限公司-企业信用报告.pdf",
+      "company": { "name": "宁波甬盛国际贸易有限公司", "uscc": "91330206MA2AF5T81N" },
+      "loans": [
+        { "lender": "中国银行宁波分行", "amount": 8000000, "balance": 8000000, "maturity_date": "2026-12-15", "status": "active" },
+        { "lender": "宁波银行北仑支行", "amount": 5000000, "balance": 5000000, "maturity_date": "2027-03-01", "status": "active" },
+        { "lender": "中国民生银行宁波分行", "amount": 3000000, "balance": 3000000, "maturity_date": "2026-11-01", "status": "overdue" }
+      ]
+    },
+    {
+      "file": "samples/pdf/合肥徽能新能源科技有限公司-企业信用报告.pdf",
+      "company": { "name": "合肥徽能新能源科技有限公司", "uscc": "91340100MA2T9K3L5P" },
+      "loans": [
+        { "lender": "徽商银行合肥分行", "amount": 12000000, "balance": 9800000, "maturity_date": "2027-09-30", "status": "active" },
+        { "lender": "国家开发银行安徽省分行", "amount": 20000000, "balance": 20000000, "maturity_date": "2028-01-15", "status": "active" }
+      ]
+    },
+    {
+      "file": "samples/pdf/上海麦禾餐饮管理有限公司-企业信用报告.pdf",
+      "company": { "name": "上海麦禾餐饮管理有限公司", "uscc": "91310115MA1K4R6X2W" },
+      "loans": [
+        { "lender": "上海银行浦东分行", "amount": 1500000, "balance": 1500000, "maturity_date": "2027-08-01", "status": "active" },
+        { "lender": "上海农商银行", "amount": 800000, "balance": 800000, "maturity_date": "2027-02-28", "status": "active" }
+      ]
+    }
+  ]
+}

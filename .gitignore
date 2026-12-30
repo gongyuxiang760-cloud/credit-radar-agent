@@ -1,0 +1,16 @@
+node_modules
+data
+public
+.env
+*.log
+.DS_Store
+eval/last-report.json
+
+# 真实企业征信样例与评测结果，不提交
+samples/real/
+eval/golden-real.json
+eval/last-real-report.json
+docs/screenshots/real-*.png
+
+# 根目录用户上传的真实 PDF，不提交
+/*.pdf

@@ -1,0 +1,13 @@
+node_modules
+data
+public
+.git
+*.log
+.DS_Store
+docs/screenshots
+
+samples/real
+
+eval/golden-real.json
+eval/last-real-report.json
+eval/run-real.js
